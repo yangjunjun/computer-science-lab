@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+._*
+
+# Node.js dependencies and package manager cache
+node_modules/
+.pnpm-store/
+
+# Local environment variables (keep example templates)
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Build output and test coverage
+dist/
+build/
+coverage/
+.nyc_output/
+*.tsbuildinfo
+
+# Logs
+*.log
+
+# Editor temporary files
+*.swp
+*.swo
+*~
