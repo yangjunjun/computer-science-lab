@@ -1,5 +1,7 @@
 # [Teach Yourself Computer Science（自学计算机科学）](https://teachyourselfcs.com/?utm_source=chatgpt.com)
 
+**当前学习主题：SICP JavaScript 版** · [中文笔记与代码](./sicp/readme.md) · [English notes and code](./sicp/readme.en.md)
+
 ref: https://chatgpt.com/share/6b06585b-5a24-83ee-9192-0755fc8cb2bc
 
 希望进一步理解计算机底层原理的开发者，这条路线比继续学习各种新的开发框架更有长期价值。
