@@ -1,6 +1,24 @@
 # [Teach Yourself Computer Science（自学计算机科学）](https://teachyourselfcs.com/?utm_source=chatgpt.com)
 
-**当前学习主题：SICP JavaScript 版** · [中文笔记与代码](./sicp/readme.md) · [English notes and code](./sicp/readme.en.md)
+[English](./readme.en.md)
+
+## 自学主题目录
+
+以 SICP JS 为起点，其余八个主题各设五个实验章节。每章有中英文笔记、可运行实验和测试；章节按学习顺序编排，不是对参考教材全部章节的逐章翻译。实验统一用原生 JavaScript 和 Node.js 20+，不用安装依赖。
+
+| 主题 | 中文 | English |
+| --- | --- | --- |
+| SICP JavaScript | [笔记](./sicp/readme.md) | [Notes](./sicp/readme.en.md) |
+| 计算机数学 | [笔记](./mathematics/readme.md) | [Notes](./mathematics/readme.en.md) |
+| 算法与数据结构 | [笔记](./algorithms/readme.md) | [Notes](./algorithms/readme.en.md) |
+| 解释器 | [笔记](./interpreters/readme.md) | [Notes](./interpreters/readme.en.md) |
+| 计算机体系结构 | [笔记](./computer-architecture/readme.md) | [Notes](./computer-architecture/readme.en.md) |
+| 操作系统 | [笔记](./operating-systems/readme.md) | [Notes](./operating-systems/readme.en.md) |
+| 计算机网络 | [笔记](./networking/readme.md) | [Notes](./networking/readme.en.md) |
+| 数据库 | [笔记](./databases/readme.md) | [Notes](./databases/readme.en.md) |
+| 分布式系统 | [笔记](./distributed-systems/readme.md) | [Notes](./distributed-systems/readme.en.md) |
+
+从仓库根目录运行 `npm test` 可验证全部实验；运行单个例子，例如 `node operating-systems/chapter-01/src/demo.js`。先预测结果，再运行；改一个假设，用测试检验模型。
 
 ref: https://chatgpt.com/share/6b06585b-5a24-83ee-9192-0755fc8cb2bc
 
